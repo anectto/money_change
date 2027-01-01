@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>뚝딱 환율 — 나만의 무료 환율 계산기</title>
 
   <!-- iOS & Android PWA 홈 화면 추가 설정 -->
@@ -10,7 +10,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="뚝딱 환율" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="theme-color" content="#eef7f6" />
+  <meta name="theme-color" content="#ffffff" />
   <meta name="description" content="광고 없이 바로 눌러 쓰는 나만의 무료 실시간 환율 계산기 웹앱" />
 
   <!-- GitHub Pages에 apple-touch-icon.png를 함께 올리면 아이폰 홈 화면 아이콘으로 자동 적용됩니다 -->
@@ -69,14 +69,10 @@
       color: var(--text-main);
       font-family: "Inter", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
       font-variant-numeric: tabular-nums;
-      -webkit-font-smoothing: antialiased;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding-top: max(8px, env(safe-area-inset-top));
-      padding-bottom: max(10px, env(safe-area-inset-bottom));
-      padding-left: max(8px, env(safe-area-inset-left));
-      padding-right: max(8px, env(safe-area-inset-right));
+      padding: 10px 8px 12px 8px;
     }
 
     .app-shell {
@@ -157,25 +153,24 @@
     .status-pill {
       font-size: 11px;
       font-weight: 800;
-      padding: 2px 7px;
+      padding: 2px 8px;
       border-radius: 999px;
-      background: #d1fae5;
-      color: #065f46;
-      border: 1px solid #6ee7b7;
+      background: #059669;
+      color: #ffffff;
+      border: none;
       white-space: nowrap;
     }
 
     .status-pill.offline {
-      background: #fef3c7;
-      color: #92400e;
-      border-color: #fcd34d;
+      background: #d97706;
+      color: #ffffff;
     }
 
     .brand-sub {
-      margin: 3px 0 0 0;
+      margin: 2px 0 0 0;
       font-size: 12.5px;
-      font-weight: 600;
-      color: #334155;
+      font-weight: 700;
+      color: #0f172a;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -1041,8 +1036,8 @@
             start_url: '.',
             display: 'standalone',
             orientation: 'portrait',
-            background_color: '#eef7f6',
-            theme_color: '#eef7f6',
+            background_color: '#ffffff',
+            theme_color: '#ffffff',
             icons: [
               { src: './apple-touch-icon.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' },
               { src: iconSrc, sizes: '128x128', type: 'image/png' }
